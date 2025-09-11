@@ -31,9 +31,14 @@ export default class Cart {
     }
 
     remove(productRemove: Standard): void {
-        if (this.products.some(product => product.id === productRemove.id)) {
-            this.products = this.products.filter(product =>
-            product.id !== productRemove.id);
+        const product = this.products.some(
+            (product) => product.id === productRemove.id
+        );
+
+        if (product) {
+            this.products = this.products.filter(
+                (product) => product.id !== productRemove.id
+            );
         }
     }
 }

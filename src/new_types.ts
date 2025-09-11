@@ -1,26 +1,19 @@
 interface Standard {
-    name: string,
-    data: number,
-    country: string,
-    slogan: string,
-    genre: string,
-    time: number,
+    readonly name: string,
+    readonly data: number,
+    readonly country: string,
+    readonly slogan: string,
+    readonly genre: string,
+    readonly time: number,
 }
 
 class Movie implements Standard {
-    name: string;
-    data: number;
-    country: string;
-    slogan: string;
-    genre: string;
-    time: number;
-
-    constructor (name: string, data: number, country: string, slogan: string, genre: string, time: number) {
-        this.name = name;
-        this.data = data;
-        this.country = country;
-        this.slogan = slogan;
-        this.genre = genre;
-        this.time = time;
-    }
+    constructor (
+        public name : string,
+        public data : number,
+        public country : string,
+        public slogan : string,
+        public genre : string,
+        public time : number
+    ) {}
 }
